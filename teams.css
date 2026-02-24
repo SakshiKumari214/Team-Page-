@@ -1,0 +1,552 @@
+
+/* ================= HEADER ================= */
+
+.main-header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 600;
+    text-decoration: none;
+    color: white;
+}
+
+.logo span {
+    font-weight: 300;
+    margin-left: 5px;
+}
+
+.nav-center a,
+.nav-right a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+}
+
+.nav-center a.active::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: #2da8ff;
+    bottom: -8px;
+    left: 0;
+}
+
+.nav-center a:hover,
+.nav-right a:hover {
+    opacity: 0.7;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero-section {
+    position: relative;
+    height: 100vh;
+    background: url("images/hero-bg.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    margin-top: 70px;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+    position: relative;
+    max-width: 700px;
+}
+
+.hero-top {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.hero-top h5 {
+    letter-spacing: 3px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 20px;
+}
+
+.line {
+    width: 250px;
+    height: 1px;
+    background: rgba(255,255,255,0.4);
+}
+
+.hero-content h1 {
+    font-size: 90px;
+    font-weight: 300;
+    margin-bottom: 40px;
+}
+
+.hero-content p {
+    font-size: 26px;
+    line-height: 1.6;
+    max-width: 600px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #111;
+}
+
+.board-section {
+    width: 85%;
+    margin: auto;
+    padding: 80px 0;
+}
+
+.section-subtitle {
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 80px;
+    font-weight: 600;
+}
+
+.director-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 120px;
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 1s ease;
+}
+
+.director-container.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.director-text {
+    width: 48%;
+}
+
+.designation {
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.director-name {
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.director-text p {
+    line-height: 1.8;
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.director-image {
+    width: 45%;
+    text-align: center;
+}
+
+.director-image img {
+    width: 100%;
+    max-width: 420px;
+}
+
+/* Alternating Layout */
+.right-image {
+    flex-direction: row;
+}
+
+.left-image {
+    flex-direction: row;
+}
+
+/* Read More Button */
+.read-more {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    font-size: 18px;
+}
+
+.arrow {
+    margin-left: 15px;
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.read-more:hover .arrow {
+    transform: translateX(8px);
+}
+/* ================= CTA SECTION ================= */
+
+.cta-section {
+    background: linear-gradient(90deg, #1a2326, #1f2a2d);
+    color: white;
+    padding: 120px 8%;
+}
+
+.cta-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-left h1 {
+    font-size: 70px;
+    font-weight: 300;
+    margin-bottom: 40px;
+}
+
+.cta-main-btn {
+    border: 1px solid #aaa;
+    padding: 18px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.cta-main-btn:hover {
+    background: white;
+    color: black;
+}
+
+.divider {
+    width: 1px;
+    height: 220px;
+    background: #555;
+}
+
+.cta-right {
+    display: flex;
+    flex-direction: column;
+}
+
+.cta-right h5 {
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.cta-btn {
+    border: 1px solid #aaa;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: white;
+    margin-bottom: 20px;
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 250px;
+    transition: 0.3s ease;
+}
+
+.cta-btn span {
+    margin-left: 15px;
+}
+
+.cta-btn:hover {
+    background: white;
+    color: black;
+}
+
+
+/* ================= FOOTER ================= */
+
+.main-footer {
+    background: black;
+    color: white;
+    padding: 40px 8%;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-logo {
+    font-weight: 300;
+}
+
+.footer-social a {
+    color: white;
+    margin-left: 20px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    color: #888;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #aaa;
+    margin-right: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+/* ================= HEADER ================= */
+
+.main-header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 600;
+    text-decoration: none;
+    color: white;
+}
+
+.logo span {
+    font-weight: 300;
+    margin-left: 5px;
+}
+
+.nav-center a,
+.nav-right a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+}
+
+.nav-center a.active::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: #2da8ff;
+    bottom: -8px;
+    left: 0;
+}
+
+.nav-center a:hover,
+.nav-right a:hover {
+    opacity: 0.7;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero-section {
+    position: relative;
+    height: 100vh;
+    background: url("pictures/who-we-are-text.avif") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    margin-top: 70px;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+    position: relative;
+    max-width: 700px;
+}
+
+.hero-top {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.hero-top h5 {
+    letter-spacing: 3px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 20px;
+}
+
+.line {
+    width: 250px;
+    height: 1px;
+    background: rgba(255,255,255,0.4);
+}
+
+.hero-content h1 {
+    font-size: 90px;
+    font-weight: 300;
+    margin-bottom: 40px;
+}
+
+.hero-content p {
+    font-size: 26px;
+    line-height: 1.6;
+    max-width: 600px;
+}
+/* ================= HEADER ================= */
+
+.main-header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 600;
+    text-decoration: none;
+    color: white;
+}
+
+.logo span {
+    font-weight: 300;
+    margin-left: 5px;
+}
+
+.nav-center a,
+.nav-right a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+}
+
+.nav-center a.active::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: #2da8ff;
+    bottom: -8px;
+    left: 0;
+}
+
+.nav-center a:hover,
+.nav-right a:hover {
+    opacity: 0.7;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero-section {
+    position: relative;
+    height: 100vh;
+    background: url("pictures/who-we-are-text.avif") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    margin-top: 75px;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+    position: relative;
+    max-width: 700px;
+}
+
+.hero-top {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.hero-top h5 {
+    letter-spacing: 3px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 20px;
+}
+
+.line {
+    width: 250px;
+    height: 1px;
+    background: rgba(255,255,255,0.4);
+}
+
+.hero-content h1 {
+    font-size: 90px;
+    font-weight: 300;
+    margin-bottom: 40px;
+}
+
+.hero-content p {
+    font-size: 26px;
+    line-height: 1.6;
+    max-width: 600px;
+}
